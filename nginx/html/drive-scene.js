@@ -58,7 +58,7 @@ const routes = [
     subtitle: '个人博客',
     path: '/blog/',
     href: '/blog/',
-    previewHref: 'https://qianxunslimg.space/',
+    previewHref: 'https://blog.almoststable.com/',
     color: 0xf2a3b3,
     position: new THREE.Vector3(14, 0, -8.6),
     angle: -Math.PI * 0.18,
